@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Soydan ve Güneş’in Yıldızı</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: black;
+    color: white;
+    font-family: "Georgia", serif;
+    overflow: hidden;
+}
+.container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.title {
+    position: absolute;
+    top: 40px;
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+.star-point {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    background: white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 20px 10px rgba(255,255,255,0.8);
+}
+.text {
+    position: absolute;
+    bottom: 80px;
+    width: 100%;
+    max-width: 900px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.7;
+    padding: 0 20px;
+}
+.footer {
+    position: absolute;
+    bottom: 30px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.8;
+}
+audio {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="starmap.jpg" class="background">
+
+    <div class="title">Soydan ve Güneş’in Yıldızı</div>
+
+    <div class="star-point"></div>
+
+    <div class="text">
+        Yıldızlar bana seni anımsatıyor…  
+        Eşsiz güzellikleri ve sonsuza kadar izlenebilme ihtimalleriyle.  
+        Bu yıldızın parlama sebebi biziz.  
+        Hiç sönmeyecek.  
+        Çünkü bu yıldız, bizi anlatıyor.
+    </div>
+
+    <div class="footer">
+        4 Eylül 2025 • 00:15 – 00:20
+    </div>
+
+    <audio autoplay loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+</body>
+</html>
